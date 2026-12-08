@@ -15,7 +15,7 @@ Here are some of the projects I have worked on during my studies:
 ## 🛠️ Skills
 
 *   Programming: HTML, CSS, JavaScript, C++, Java
-*   Design: UI/UX Design, Multimedia Tools
+*   Design: UI/UX Design, Figma
 
 ## 📫 Contact
 
