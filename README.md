@@ -1,4 +1,3 @@
-markdown
 # William Wong Du Sheng - Multimedia Computing Portfolio
 
 Welcome to my GitHub profile! I am a third-year Multimedia Computing student at UNIMAS. This repository serves as a showcase of my academic projects, coding practices and design work.
